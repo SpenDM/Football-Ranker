@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "throughWeek": 11,
+  "throughWeek": 12,
   "weekComplete": true,
   "draftOrder": [
     "LV",
@@ -39,25 +39,25 @@
   "teams": [
     {
       "abbr": "ARI",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 480.5,
-        "rush": 115.7,
-        "pass": 289.4,
-        "yardsPerGame": 306.9,
-        "pointsPerGame": 17.4,
-        "rushYardsPerGame": 93.9,
-        "rushTdsPerGame": 0.4,
-        "passYardsPerGame": 213.0,
+        "total": 480.9,
+        "rush": 118.7,
+        "pass": 288.9,
+        "yardsPerGame": 307.6,
+        "pointsPerGame": 17.3,
+        "rushYardsPerGame": 98.7,
+        "rushTdsPerGame": 0.3,
+        "passYardsPerGame": 208.9,
         "passTdsPerGame": 1.3
       },
       "defense": {
-        "total": 2.5,
+        "total": 2.7,
         "rush": 19.1,
-        "pass": 74.7,
-        "sacksPerGame": 1.9,
+        "pass": 71.9,
+        "sacksPerGame": 1.8,
         "takeawaysPerGame": 0.8,
-        "pointsAllowedPerGame": 29.4
+        "pointsAllowedPerGame": 29.2
       },
       "gameLog": [
         {
@@ -246,19 +246,31 @@
             "rush": 17.8,
             "pass": 102.36
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "WAS",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "WAS",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 17,
+          "pointsAgainst": 27,
+          "offense": {
+            "total": 485.0,
+            "rush": 151.0,
+            "pass": 284.0
+          },
+          "defense": {
+            "total": 5.0,
+            "rush": 20.0,
+            "pass": 41.4
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "PHI",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "PHI",
@@ -288,25 +300,25 @@
     },
     {
       "abbr": "ATL",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 539.7,
-        "rush": 193.5,
-        "pass": 277.2,
-        "yardsPerGame": 338.7,
-        "pointsPerGame": 20.1,
-        "rushYardsPerGame": 133.5,
-        "rushTdsPerGame": 1.0,
-        "passYardsPerGame": 205.2,
-        "passTdsPerGame": 1.1
+        "total": 537.2,
+        "rush": 204.7,
+        "pass": 267.9,
+        "yardsPerGame": 341.7,
+        "pointsPerGame": 19.5,
+        "rushYardsPerGame": 139.3,
+        "rushTdsPerGame": 1.1,
+        "passYardsPerGame": 202.5,
+        "passTdsPerGame": 1.0
       },
       "defense": {
-        "total": 4.3,
-        "rush": 17.3,
-        "pass": 76.3,
-        "sacksPerGame": 2.1,
+        "total": 4.1,
+        "rush": 17.8,
+        "pass": 74.2,
+        "sacksPerGame": 2.0,
         "takeawaysPerGame": 0.9,
-        "pointsAllowedPerGame": 25.8
+        "pointsAllowedPerGame": 26.0
       },
       "gameLog": [
         {
@@ -478,19 +490,31 @@
             "rush": 12.2,
             "pass": 120.72
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "MIN",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "MIN",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 14,
+          "pointsAgainst": 28,
+          "offense": {
+            "total": 512.0,
+            "rush": 317.0,
+            "pass": 175.0
+          },
+          "defense": {
+            "total": 2.0,
+            "rush": 22.7,
+            "pass": 53.04
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "DET",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "DET",
@@ -525,24 +549,24 @@
     },
     {
       "abbr": "BAL",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 571.9,
-        "rush": 212.1,
-        "pass": 283.5,
-        "yardsPerGame": 351.9,
-        "pointsPerGame": 22.0,
-        "rushYardsPerGame": 128.5,
-        "rushTdsPerGame": 1.4,
-        "passYardsPerGame": 223.5,
+        "total": 575.0,
+        "rush": 210.1,
+        "pass": 285.8,
+        "yardsPerGame": 354.2,
+        "pointsPerGame": 22.1,
+        "rushYardsPerGame": 128.4,
+        "rushTdsPerGame": 1.3,
+        "passYardsPerGame": 225.8,
         "passTdsPerGame": 1.0
       },
       "defense": {
-        "total": 3.9,
-        "rush": 20.1,
-        "pass": 64.3,
-        "sacksPerGame": 2.0,
-        "takeawaysPerGame": 0.9,
+        "total": 4.2,
+        "rush": 19.0,
+        "pass": 66.8,
+        "sacksPerGame": 2.5,
+        "takeawaysPerGame": 0.8,
         "pointsAllowedPerGame": 26.7
       },
       "gameLog": [
@@ -732,19 +756,31 @@
             "rush": 28.7,
             "pass": 75.56
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "HOU",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "HOU",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 23,
+          "pointsAgainst": 26,
+          "offense": {
+            "total": 609.0,
+            "rush": 188.0,
+            "pass": 311.0
+          },
+          "defense": {
+            "total": 8.0,
+            "rush": 7.5,
+            "pass": 94.44
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 14,
+        "opponent": "TB",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 14,
           "opponent": "TB",
@@ -774,25 +810,25 @@
     },
     {
       "abbr": "BUF",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 715.6,
-        "rush": 272.9,
-        "pass": 341.7,
-        "yardsPerGame": 402.6,
-        "pointsPerGame": 31.3,
-        "rushYardsPerGame": 146.9,
-        "rushTdsPerGame": 2.1,
-        "passYardsPerGame": 255.7,
-        "passTdsPerGame": 1.4
+        "total": 684.8,
+        "rush": 268.6,
+        "pass": 318.0,
+        "yardsPerGame": 388.5,
+        "pointsPerGame": 29.6,
+        "rushYardsPerGame": 148.6,
+        "rushTdsPerGame": 2.0,
+        "passYardsPerGame": 239.8,
+        "passTdsPerGame": 1.3
       },
       "defense": {
-        "total": 7.0,
+        "total": 6.8,
         "rush": 13.2,
-        "pass": 68.4,
-        "sacksPerGame": 2.3,
-        "takeawaysPerGame": 1.5,
-        "pointsAllowedPerGame": 20.8
+        "pass": 65.9,
+        "sacksPerGame": 2.2,
+        "takeawaysPerGame": 1.4,
+        "pointsAllowedPerGame": 19.8
       },
       "gameLog": [
         {
@@ -964,19 +1000,31 @@
             "rush": 9.9,
             "pass": 24.28
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "KC",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "KC",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 13,
+          "pointsAgainst": 10,
+          "offense": {
+            "total": 377.0,
+            "rush": 226.0,
+            "pass": 81.0
+          },
+          "defense": {
+            "total": 5.0,
+            "rush": 13.4,
+            "pass": 40.36
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "NE",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "NE",
@@ -1011,25 +1059,25 @@
     },
     {
       "abbr": "CAR",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 629.2,
-        "rush": 173.4,
-        "pass": 377.8,
-        "yardsPerGame": 375.2,
-        "pointsPerGame": 25.4,
-        "rushYardsPerGame": 105.4,
-        "rushTdsPerGame": 1.1,
-        "passYardsPerGame": 269.8,
+        "total": 651.9,
+        "rush": 191.7,
+        "pass": 382.0,
+        "yardsPerGame": 386.5,
+        "pointsPerGame": 26.5,
+        "rushYardsPerGame": 113.5,
+        "rushTdsPerGame": 1.3,
+        "passYardsPerGame": 272.9,
         "passTdsPerGame": 1.8
       },
       "defense": {
-        "total": 5.4,
-        "rush": 21.7,
-        "pass": 66.0,
-        "sacksPerGame": 1.6,
+        "total": 5.9,
+        "rush": 22.3,
+        "pass": 67.5,
+        "sacksPerGame": 2.0,
         "takeawaysPerGame": 1.6,
-        "pointsAllowedPerGame": 26.9
+        "pointsAllowedPerGame": 26.3
       },
       "gameLog": [
         {
@@ -1201,19 +1249,31 @@
             "pass": 68.64,
             "total": 7.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "TB",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "TB",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 38,
+          "pointsAgainst": 20,
+          "offense": {
+            "total": 879.0,
+            "rush": 375.0,
+            "pass": 424.0
+          },
+          "defense": {
+            "total": 11.0,
+            "rush": 28.4,
+            "pass": 82.22
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "MIN",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "MIN",
@@ -1248,25 +1308,25 @@
     },
     {
       "abbr": "CHI",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 653.5,
-        "rush": 244.4,
-        "pass": 321.1,
-        "yardsPerGame": 391.5,
-        "pointsPerGame": 26.2,
-        "rushYardsPerGame": 142.4,
-        "rushTdsPerGame": 1.7,
-        "passYardsPerGame": 249.1,
-        "passTdsPerGame": 1.2
+        "total": 674.2,
+        "rush": 253.6,
+        "pass": 334.2,
+        "yardsPerGame": 400.5,
+        "pointsPerGame": 27.4,
+        "rushYardsPerGame": 142.7,
+        "rushTdsPerGame": 1.8,
+        "passYardsPerGame": 257.8,
+        "passTdsPerGame": 1.3
       },
       "defense": {
-        "total": 8.6,
-        "rush": 14.4,
-        "pass": 64.6,
-        "sacksPerGame": 3.2,
+        "total": 7.6,
+        "rush": 17.0,
+        "pass": 65.7,
+        "sacksPerGame": 2.9,
         "takeawaysPerGame": 1.5,
-        "pointsAllowedPerGame": 19.7
+        "pointsAllowedPerGame": 21.1
       },
       "gameLog": [
         {
@@ -1438,19 +1498,31 @@
             "rush": 12.0,
             "pass": 62.08
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "DET",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "DET",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 39,
+          "pointsAgainst": 35,
+          "offense": {
+            "total": 881.0,
+            "rush": 346.0,
+            "pass": 465.0
+          },
+          "defense": {
+            "total": -2.0,
+            "rush": 42.6,
+            "pass": 76.82
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "JAX",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "JAX",
@@ -1485,25 +1557,25 @@
     },
     {
       "abbr": "CIN",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 686.9,
-        "rush": 115.4,
-        "pass": 483.5,
-        "yardsPerGame": 388.9,
-        "pointsPerGame": 29.8,
-        "rushYardsPerGame": 79.4,
+        "total": 666.0,
+        "rush": 121.8,
+        "pass": 457.8,
+        "yardsPerGame": 377.8,
+        "pointsPerGame": 28.8,
+        "rushYardsPerGame": 83.6,
         "rushTdsPerGame": 0.6,
-        "passYardsPerGame": 309.5,
-        "passTdsPerGame": 2.9
+        "passYardsPerGame": 294.2,
+        "passTdsPerGame": 2.7
       },
       "defense": {
-        "total": 6.9,
-        "rush": 18.1,
-        "pass": 65.2,
-        "sacksPerGame": 2.9,
+        "total": 7.0,
+        "rush": 17.2,
+        "pass": 64.9,
+        "sacksPerGame": 2.8,
         "takeawaysPerGame": 1.2,
-        "pointsAllowedPerGame": 21.5
+        "pointsAllowedPerGame": 20.4
       },
       "gameLog": [
         {
@@ -1675,19 +1747,31 @@
             "rush": 21.0,
             "pass": 63.46
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "NO",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "NO",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 19,
+          "pointsAgainst": 9,
+          "offense": {
+            "total": 457.0,
+            "rush": 186.0,
+            "pass": 201.0
+          },
+          "defense": {
+            "total": 8.0,
+            "rush": 8.7,
+            "pass": 61.32
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "CLE",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "CLE",
@@ -1722,25 +1806,25 @@
     },
     {
       "abbr": "CLE",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 527.2,
-        "rush": 151.5,
-        "pass": 297.7,
-        "yardsPerGame": 339.2,
-        "pointsPerGame": 18.8,
-        "rushYardsPerGame": 97.5,
-        "rushTdsPerGame": 0.9,
-        "passYardsPerGame": 241.7,
+        "total": 522.6,
+        "rush": 144.7,
+        "pass": 300.6,
+        "yardsPerGame": 339.9,
+        "pointsPerGame": 18.3,
+        "rushYardsPerGame": 95.6,
+        "rushTdsPerGame": 0.8,
+        "passYardsPerGame": 244.3,
         "passTdsPerGame": 0.9
       },
       "defense": {
-        "total": 5.9,
-        "rush": 17.4,
-        "pass": 63.2,
-        "sacksPerGame": 2.7,
-        "takeawaysPerGame": 1.3,
-        "pointsAllowedPerGame": 22.0
+        "total": 6.0,
+        "rush": 16.5,
+        "pass": 61.6,
+        "sacksPerGame": 3.0,
+        "takeawaysPerGame": 1.2,
+        "pointsAllowedPerGame": 21.5
       },
       "gameLog": [
         {
@@ -1912,19 +1996,31 @@
             "rush": 8.8,
             "pass": 77.54
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "LV",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "LV",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 13,
+          "pointsAgainst": 16,
+          "offense": {
+            "total": 477.0,
+            "rush": 77.0,
+            "pass": 330.0
+          },
+          "defense": {
+            "total": 7.0,
+            "rush": 7.3,
+            "pass": 45.36
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "CIN",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "CIN",
@@ -1959,25 +2055,25 @@
     },
     {
       "abbr": "DAL",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 691.1,
-        "rush": 187.5,
-        "pass": 415.4,
-        "yardsPerGame": 384.7,
-        "pointsPerGame": 30.6,
-        "rushYardsPerGame": 107.5,
-        "rushTdsPerGame": 1.3,
-        "passYardsPerGame": 277.2,
-        "passTdsPerGame": 2.3
+        "total": 702.0,
+        "rush": 199.5,
+        "pass": 415.0,
+        "yardsPerGame": 389.5,
+        "pointsPerGame": 31.2,
+        "rushYardsPerGame": 111.2,
+        "rushTdsPerGame": 1.4,
+        "passYardsPerGame": 278.3,
+        "passTdsPerGame": 2.2
       },
       "defense": {
-        "total": 3.9,
-        "rush": 23.0,
-        "pass": 75.0,
-        "sacksPerGame": 2.5,
+        "total": 3.8,
+        "rush": 22.1,
+        "pass": 76.7,
+        "sacksPerGame": 2.7,
         "takeawaysPerGame": 0.8,
-        "pointsAllowedPerGame": 28.4
+        "pointsAllowedPerGame": 29.2
       },
       "gameLog": [
         {
@@ -2166,19 +2262,31 @@
             "rush": 18.6,
             "pass": 73.72
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "PHI",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "PHI",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 38,
+          "pointsAgainst": 39,
+          "offense": {
+            "total": 822.0,
+            "rush": 331.0,
+            "pass": 411.0
+          },
+          "defense": {
+            "total": 3.0,
+            "rush": 12.8,
+            "pass": 95.34
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "SEA",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "SEA",
@@ -2208,25 +2316,25 @@
     },
     {
       "abbr": "DEN",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 527.1,
-        "rush": 169.6,
-        "pass": 273.5,
-        "yardsPerGame": 291.1,
-        "pointsPerGame": 23.6,
-        "rushYardsPerGame": 95.6,
-        "rushTdsPerGame": 1.2,
-        "passYardsPerGame": 195.5,
-        "passTdsPerGame": 1.2
+        "total": 505.7,
+        "rush": 160.8,
+        "pass": 264.0,
+        "yardsPerGame": 286.6,
+        "pointsPerGame": 21.9,
+        "rushYardsPerGame": 93.5,
+        "rushTdsPerGame": 1.1,
+        "passYardsPerGame": 193.1,
+        "passTdsPerGame": 1.1
       },
       "defense": {
-        "total": 7.7,
-        "rush": 16.0,
-        "pass": 72.7,
-        "sacksPerGame": 3.1,
+        "total": 7.5,
+        "rush": 15.4,
+        "pass": 69.6,
+        "sacksPerGame": 2.9,
         "takeawaysPerGame": 1.3,
-        "pointsAllowedPerGame": 21.0
+        "pointsAllowedPerGame": 21.5
       },
       "gameLog": [
         {
@@ -2398,19 +2506,31 @@
             "rush": 14.3,
             "pass": 83.38
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "PIT",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "PIT",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 5,
+          "pointsAgainst": 27,
+          "offense": {
+            "total": 292.0,
+            "rush": 73.0,
+            "pass": 169.0
+          },
+          "defense": {
+            "total": 5.0,
+            "rush": 9.7,
+            "pass": 38.88
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "MIA",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "MIA",
@@ -2445,25 +2565,25 @@
     },
     {
       "abbr": "DET",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 693.6,
-        "rush": 216.2,
-        "pass": 393.4,
-        "yardsPerGame": 405.6,
-        "pointsPerGame": 28.8,
-        "rushYardsPerGame": 132.2,
-        "rushTdsPerGame": 1.4,
-        "passYardsPerGame": 273.4,
-        "passTdsPerGame": 2.0
+        "total": 713.2,
+        "rush": 235.3,
+        "pass": 391.5,
+        "yardsPerGame": 419.5,
+        "pointsPerGame": 29.4,
+        "rushYardsPerGame": 142.5,
+        "rushTdsPerGame": 1.5,
+        "passYardsPerGame": 277.0,
+        "passTdsPerGame": 1.9
       },
       "defense": {
-        "total": 6.0,
-        "rush": 13.5,
-        "pass": 79.9,
+        "total": 5.8,
+        "rush": 15.5,
+        "pass": 81.4,
         "sacksPerGame": 3.6,
         "takeawaysPerGame": 0.9,
-        "pointsAllowedPerGame": 22.0
+        "pointsAllowedPerGame": 23.5
       },
       "gameLog": [
         {
@@ -2635,19 +2755,31 @@
             "rush": 18.0,
             "pass": 66.18
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "CHI",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "CHI",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 35,
+          "pointsAgainst": 39,
+          "offense": {
+            "total": 909.0,
+            "rush": 426.0,
+            "pass": 373.0
+          },
+          "defense": {
+            "rush": 34.6,
+            "pass": 96.3,
+            "total": 4.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "ATL",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "ATL",
@@ -2682,25 +2814,25 @@
     },
     {
       "abbr": "GB",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 577.1,
-        "rush": 105.0,
-        "pass": 406.1,
-        "yardsPerGame": 351.1,
-        "pointsPerGame": 22.6,
-        "rushYardsPerGame": 67.0,
-        "rushTdsPerGame": 0.6,
-        "passYardsPerGame": 284.1,
-        "passTdsPerGame": 2.0
+        "total": 559.5,
+        "rush": 100.5,
+        "pass": 392.6,
+        "yardsPerGame": 342.2,
+        "pointsPerGame": 21.7,
+        "rushYardsPerGame": 65.9,
+        "rushTdsPerGame": 0.5,
+        "passYardsPerGame": 276.3,
+        "passTdsPerGame": 1.9
       },
       "defense": {
-        "total": 7.2,
-        "rush": 17.9,
-        "pass": 66.9,
-        "sacksPerGame": 2.9,
-        "takeawaysPerGame": 2.0,
-        "pointsAllowedPerGame": 22.1
+        "total": 6.8,
+        "rush": 19.6,
+        "pass": 63.9,
+        "sacksPerGame": 2.7,
+        "takeawaysPerGame": 1.9,
+        "pointsAllowedPerGame": 22.5
       },
       "gameLog": [
         {
@@ -2872,19 +3004,31 @@
             "rush": 18.9,
             "pass": 67.98
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "LAR",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "LAR",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 13,
+          "pointsAgainst": 26,
+          "offense": {
+            "total": 383.0,
+            "rush": 55.0,
+            "pass": 258.0
+          },
+          "defense": {
+            "total": 3.0,
+            "rush": 36.1,
+            "pass": 33.6
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "NO",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "NO",
@@ -2919,25 +3063,25 @@
     },
     {
       "abbr": "HOU",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 620.5,
-        "rush": 131.2,
-        "pass": 400.3,
-        "yardsPerGame": 361.5,
+        "total": 626.0,
+        "rush": 126.1,
+        "pass": 406.3,
+        "yardsPerGame": 366.9,
         "pointsPerGame": 25.9,
-        "rushYardsPerGame": 95.2,
-        "rushTdsPerGame": 0.6,
-        "passYardsPerGame": 266.3,
+        "rushYardsPerGame": 93.4,
+        "rushTdsPerGame": 0.5,
+        "passYardsPerGame": 273.5,
         "passTdsPerGame": 2.2
       },
       "defense": {
-        "total": 7.1,
-        "rush": 16.4,
-        "pass": 67.1,
-        "sacksPerGame": 3.5,
-        "takeawaysPerGame": 1.0,
-        "pointsAllowedPerGame": 22.2
+        "total": 6.6,
+        "rush": 16.6,
+        "pass": 66.3,
+        "sacksPerGame": 3.2,
+        "takeawaysPerGame": 0.9,
+        "pointsAllowedPerGame": 22.3
       },
       "gameLog": [
         {
@@ -3109,19 +3253,31 @@
             "rush": 3.8,
             "pass": 30.16
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "BAL",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "BAL",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 26,
+          "pointsAgainst": 23,
+          "offense": {
+            "total": 681.0,
+            "rush": 75.0,
+            "pass": 466.0
+          },
+          "defense": {
+            "rush": 18.8,
+            "pass": 58.14,
+            "total": 2.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "PIT",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "PIT",
@@ -3156,25 +3312,25 @@
     },
     {
       "abbr": "IND",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 485.4,
-        "rush": 178.8,
-        "pass": 218.4,
-        "yardsPerGame": 293.5,
-        "pointsPerGame": 19.2,
-        "rushYardsPerGame": 113.4,
-        "rushTdsPerGame": 1.1,
-        "passYardsPerGame": 180.2,
+        "total": 502.1,
+        "rush": 194.6,
+        "pass": 216.7,
+        "yardsPerGame": 301.2,
+        "pointsPerGame": 20.1,
+        "rushYardsPerGame": 119.6,
+        "rushTdsPerGame": 1.2,
+        "passYardsPerGame": 181.7,
         "passTdsPerGame": 0.6
       },
       "defense": {
-        "total": 3.9,
-        "rush": 18.9,
-        "pass": 67.9,
-        "sacksPerGame": 2.1,
-        "takeawaysPerGame": 0.7,
-        "pointsAllowedPerGame": 27.0
+        "total": 4.0,
+        "rush": 19.5,
+        "pass": 67.1,
+        "sacksPerGame": 2.2,
+        "takeawaysPerGame": 0.8,
+        "pointsAllowedPerGame": 27.6
       },
       "gameLog": [
         {
@@ -3363,19 +3519,31 @@
             "pass": 76.16,
             "total": 3.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "NYG",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "NYG",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 30,
+          "pointsAgainst": 34,
+          "offense": {
+            "total": 686.0,
+            "rush": 368.0,
+            "pass": 198.0
+          },
+          "defense": {
+            "total": 5.0,
+            "rush": 25.6,
+            "pass": 58.52
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 14,
+        "opponent": "PHI",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 14,
           "opponent": "PHI",
@@ -3405,25 +3573,25 @@
     },
     {
       "abbr": "JAX",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 660.0,
-        "rush": 167.7,
-        "pass": 391.3,
-        "yardsPerGame": 373.0,
-        "pointsPerGame": 28.7,
-        "rushYardsPerGame": 113.7,
-        "rushTdsPerGame": 0.9,
-        "passYardsPerGame": 259.3,
-        "passTdsPerGame": 2.2
+        "total": 665.5,
+        "rush": 182.6,
+        "pass": 379.2,
+        "yardsPerGame": 370.9,
+        "pointsPerGame": 29.5,
+        "rushYardsPerGame": 111.7,
+        "rushTdsPerGame": 1.2,
+        "passYardsPerGame": 259.2,
+        "passTdsPerGame": 2.0
       },
       "defense": {
-        "total": 7.8,
-        "rush": 12.2,
-        "pass": 62.4,
-        "sacksPerGame": 1.7,
-        "takeawaysPerGame": 1.7,
-        "pointsAllowedPerGame": 16.7
+        "total": 7.5,
+        "rush": 12.7,
+        "pass": 63.3,
+        "sacksPerGame": 1.8,
+        "takeawaysPerGame": 1.5,
+        "pointsAllowedPerGame": 17.0
       },
       "gameLog": [
         {
@@ -3595,19 +3763,31 @@
             "rush": 11.7,
             "pass": 52.22
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "TEN",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "TEN",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 37,
+          "pointsAgainst": 20,
+          "offense": {
+            "total": 720.0,
+            "rush": 332.0,
+            "pass": 258.0
+          },
+          "defense": {
+            "total": 4.0,
+            "rush": 18.3,
+            "pass": 72.42
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "CHI",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "CHI",
@@ -3642,25 +3822,25 @@
     },
     {
       "abbr": "KC",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 676.1,
-        "rush": 200.2,
-        "pass": 402.9,
-        "yardsPerGame": 405.1,
-        "pointsPerGame": 27.1,
-        "rushYardsPerGame": 134.2,
+        "total": 646.3,
+        "rush": 194.2,
+        "pass": 382.1,
+        "yardsPerGame": 390.8,
+        "pointsPerGame": 25.5,
+        "rushYardsPerGame": 128.7,
         "rushTdsPerGame": 1.1,
-        "passYardsPerGame": 270.9,
-        "passTdsPerGame": 2.2
+        "passYardsPerGame": 262.1,
+        "passTdsPerGame": 2.0
       },
       "defense": {
-        "total": 7.1,
-        "rush": 12.8,
-        "pass": 58.8,
+        "total": 7.4,
+        "rush": 13.6,
+        "pass": 55.0,
         "sacksPerGame": 1.9,
-        "takeawaysPerGame": 1.3,
-        "pointsAllowedPerGame": 16.3
+        "takeawaysPerGame": 1.4,
+        "pointsAllowedPerGame": 16.0
       },
       "gameLog": [
         {
@@ -3832,19 +4012,31 @@
             "pass": 49.7,
             "total": 7.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "BUF",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "BUF",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 10,
+          "pointsAgainst": 13,
+          "offense": {
+            "total": 348.0,
+            "rush": 134.0,
+            "pass": 174.0
+          },
+          "defense": {
+            "rush": 22.6,
+            "pass": 17.34,
+            "total": 10.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "LAR",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "LAR",
@@ -3879,25 +4071,25 @@
     },
     {
       "abbr": "LAC",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 478.9,
-        "rush": 165.4,
-        "pass": 241.5,
-        "yardsPerGame": 310.9,
-        "pointsPerGame": 16.8,
-        "rushYardsPerGame": 123.4,
+        "total": 473.6,
+        "rush": 168.6,
+        "pass": 235.9,
+        "yardsPerGame": 311.8,
+        "pointsPerGame": 16.2,
+        "rushYardsPerGame": 125.0,
         "rushTdsPerGame": 0.7,
-        "passYardsPerGame": 187.5,
-        "passTdsPerGame": 0.9
+        "passYardsPerGame": 186.8,
+        "passTdsPerGame": 0.8
       },
       "defense": {
-        "total": 4.0,
-        "rush": 19.0,
-        "pass": 67.2,
+        "total": 3.6,
+        "rush": 20.3,
+        "pass": 66.6,
         "sacksPerGame": 1.6,
         "takeawaysPerGame": 1.4,
-        "pointsAllowedPerGame": 26.6
+        "pointsAllowedPerGame": 27.4
       },
       "gameLog": [
         {
@@ -4069,19 +4261,31 @@
             "rush": 16.5,
             "pass": 71.64
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "NE",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "NE",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 10,
+          "pointsAgainst": 35,
+          "offense": {
+            "total": 421.0,
+            "rush": 201.0,
+            "pass": 180.0
+          },
+          "defense": {
+            "total": 0.0,
+            "rush": 33.2,
+            "pass": 61.32
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "TB",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "TB",
@@ -4116,25 +4320,25 @@
     },
     {
       "abbr": "LAR",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 644.6,
-        "rush": 205.0,
-        "pass": 377.6,
-        "yardsPerGame": 396.6,
-        "pointsPerGame": 24.8,
-        "rushYardsPerGame": 133.0,
-        "rushTdsPerGame": 1.2,
-        "passYardsPerGame": 263.6,
-        "passTdsPerGame": 1.9
+        "total": 644.3,
+        "rush": 219.2,
+        "pass": 356.0,
+        "yardsPerGame": 395.2,
+        "pointsPerGame": 24.9,
+        "rushYardsPerGame": 142.8,
+        "rushTdsPerGame": 1.3,
+        "passYardsPerGame": 252.4,
+        "passTdsPerGame": 1.7
       },
       "defense": {
-        "total": 6.4,
-        "rush": 11.9,
-        "pass": 57.1,
-        "sacksPerGame": 2.1,
-        "takeawaysPerGame": 1.2,
-        "pointsAllowedPerGame": 18.7
+        "total": 6.8,
+        "rush": 11.3,
+        "pass": 56.3,
+        "sacksPerGame": 2.0,
+        "takeawaysPerGame": 1.4,
+        "pointsAllowedPerGame": 18.2
       },
       "gameLog": [
         {
@@ -4306,19 +4510,31 @@
             "pass": 22.12,
             "total": 16.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "GB",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "GB",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 26,
+          "pointsAgainst": 13,
+          "offense": {
+            "total": 641.0,
+            "rush": 361.0,
+            "pass": 140.0
+          },
+          "defense": {
+            "rush": 5.5,
+            "pass": 48.72,
+            "total": 11.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "KC",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "KC",
@@ -4353,25 +4569,25 @@
     },
     {
       "abbr": "LV",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 582.8,
-        "rush": 110.0,
-        "pass": 382.8,
-        "yardsPerGame": 332.8,
-        "pointsPerGame": 25.0,
-        "rushYardsPerGame": 77.3,
+        "total": 568.2,
+        "rush": 106.9,
+        "pass": 370.4,
+        "yardsPerGame": 325.7,
+        "pointsPerGame": 24.2,
+        "rushYardsPerGame": 76.9,
         "rushTdsPerGame": 0.5,
-        "passYardsPerGame": 255.5,
-        "passTdsPerGame": 2.1
+        "passYardsPerGame": 248.8,
+        "passTdsPerGame": 2.0
       },
       "defense": {
-        "total": 4.7,
-        "rush": 23.1,
+        "total": 5.1,
+        "rush": 21.8,
         "pass": 72.4,
-        "sacksPerGame": 2.0,
+        "sacksPerGame": 2.1,
         "takeawaysPerGame": 1.5,
-        "pointsAllowedPerGame": 29.7
+        "pointsAllowedPerGame": 28.3
       },
       "gameLog": [
         {
@@ -4560,19 +4776,31 @@
             "pass": 58.5,
             "total": -1.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "CLE",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "CLE",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 16,
+          "pointsAgainst": 13,
+          "offense": {
+            "total": 407.0,
+            "rush": 73.0,
+            "pass": 234.0
+          },
+          "defense": {
+            "rush": 7.7,
+            "pass": 71.8,
+            "total": 9.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 14,
+        "opponent": "LAC",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 14,
           "opponent": "LAC",
@@ -4602,25 +4830,25 @@
     },
     {
       "abbr": "MIA",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 447.4,
-        "rush": 159.7,
-        "pass": 222.7,
-        "yardsPerGame": 290.4,
-        "pointsPerGame": 15.7,
-        "rushYardsPerGame": 111.7,
-        "rushTdsPerGame": 0.8,
-        "passYardsPerGame": 178.7,
+        "total": 444.5,
+        "rush": 152.2,
+        "pass": 227.7,
+        "yardsPerGame": 290.8,
+        "pointsPerGame": 15.4,
+        "rushYardsPerGame": 108.5,
+        "rushTdsPerGame": 0.7,
+        "passYardsPerGame": 182.3,
         "passTdsPerGame": 0.7
       },
       "defense": {
         "total": 4.1,
-        "rush": 16.4,
-        "pass": 68.2,
+        "rush": 16.1,
+        "pass": 67.1,
         "sacksPerGame": 1.6,
         "takeawaysPerGame": 1.1,
-        "pointsAllowedPerGame": 25.0
+        "pointsAllowedPerGame": 24.8
       },
       "gameLog": [
         {
@@ -4792,19 +5020,31 @@
             "pass": 80.76,
             "total": 7.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "NYJ",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "NYJ",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 12,
+          "pointsAgainst": 23,
+          "offense": {
+            "total": 415.0,
+            "rush": 77.0,
+            "pass": 278.0
+          },
+          "defense": {
+            "total": 4.0,
+            "rush": 13.5,
+            "pass": 56.02
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "DEN",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "DEN",
@@ -4839,25 +5079,25 @@
     },
     {
       "abbr": "MIN",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 481.4,
-        "rush": 134.6,
-        "pass": 254.8,
-        "yardsPerGame": 295.4,
-        "pointsPerGame": 18.6,
-        "rushYardsPerGame": 104.6,
-        "rushTdsPerGame": 0.5,
-        "passYardsPerGame": 190.8,
+        "total": 489.7,
+        "rush": 143.0,
+        "pass": 254.0,
+        "yardsPerGame": 295.2,
+        "pointsPerGame": 19.5,
+        "rushYardsPerGame": 104.8,
+        "rushTdsPerGame": 0.6,
+        "passYardsPerGame": 190.4,
         "passTdsPerGame": 1.0
       },
       "defense": {
-        "total": 10.1,
-        "rush": 14.4,
-        "pass": 51.6,
-        "sacksPerGame": 3.8,
-        "takeawaysPerGame": 1.7,
-        "pointsAllowedPerGame": 16.1
+        "total": 10.8,
+        "rush": 15.9,
+        "pass": 49.7,
+        "sacksPerGame": 3.7,
+        "takeawaysPerGame": 1.9,
+        "pointsAllowedPerGame": 15.9
       },
       "gameLog": [
         {
@@ -5029,19 +5269,31 @@
             "rush": 15.0,
             "pass": 88.4
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "ATL",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "ATL",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 28,
+          "pointsAgainst": 14,
+          "offense": {
+            "total": 573.0,
+            "rush": 227.0,
+            "pass": 246.0
+          },
+          "defense": {
+            "rush": 31.7,
+            "pass": 30.5,
+            "total": 18.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "CAR",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "CAR",
@@ -5076,25 +5328,25 @@
     },
     {
       "abbr": "NE",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 582.8,
-        "rush": 156.0,
-        "pass": 363.8,
-        "yardsPerGame": 361.8,
-        "pointsPerGame": 22.1,
-        "rushYardsPerGame": 114.0,
-        "rushTdsPerGame": 0.7,
-        "passYardsPerGame": 247.8,
+        "total": 592.5,
+        "rush": 172.0,
+        "pass": 358.7,
+        "yardsPerGame": 359.8,
+        "pointsPerGame": 23.3,
+        "rushYardsPerGame": 117.5,
+        "rushTdsPerGame": 0.9,
+        "passYardsPerGame": 242.4,
         "passTdsPerGame": 1.9
       },
       "defense": {
-        "total": 5.4,
-        "rush": 16.8,
-        "pass": 72.3,
-        "sacksPerGame": 2.7,
-        "takeawaysPerGame": 1.0,
-        "pointsAllowedPerGame": 24.2
+        "total": 6.0,
+        "rush": 16.9,
+        "pass": 69.0,
+        "sacksPerGame": 2.6,
+        "takeawaysPerGame": 1.2,
+        "pointsAllowedPerGame": 22.9
       },
       "gameLog": [
         {
@@ -5266,19 +5518,31 @@
             "pass": 90.4,
             "total": 2.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "LAC",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "LAC",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 35,
+          "pointsAgainst": 10,
+          "offense": {
+            "total": 690.0,
+            "rush": 332.0,
+            "pass": 308.0
+          },
+          "defense": {
+            "rush": 18.1,
+            "pass": 36.2,
+            "total": 12.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "BUF",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "BUF",
@@ -5313,25 +5577,25 @@
     },
     {
       "abbr": "NO",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 547.6,
-        "rush": 143.1,
-        "pass": 335.5,
-        "yardsPerGame": 332.6,
-        "pointsPerGame": 21.5,
-        "rushYardsPerGame": 93.1,
-        "rushTdsPerGame": 0.8,
-        "passYardsPerGame": 239.5,
-        "passTdsPerGame": 1.6
+        "total": 535.5,
+        "rush": 138.0,
+        "pass": 332.1,
+        "yardsPerGame": 331.9,
+        "pointsPerGame": 20.4,
+        "rushYardsPerGame": 92.5,
+        "rushTdsPerGame": 0.7,
+        "passYardsPerGame": 239.4,
+        "passTdsPerGame": 1.5
       },
       "defense": {
-        "total": 5.2,
-        "rush": 20.5,
-        "pass": 68.3,
-        "sacksPerGame": 2.8,
-        "takeawaysPerGame": 1.1,
-        "pointsAllowedPerGame": 25.7
+        "total": 5.0,
+        "rush": 20.4,
+        "pass": 65.8,
+        "sacksPerGame": 2.7,
+        "takeawaysPerGame": 1.0,
+        "pointsAllowedPerGame": 25.1
       },
       "gameLog": [
         {
@@ -5503,19 +5767,31 @@
             "pass": 58.34,
             "total": 6.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "CIN",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "CIN",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 9,
+          "pointsAgainst": 19,
+          "offense": {
+            "total": 415.0,
+            "rush": 87.0,
+            "pass": 298.0
+          },
+          "defense": {
+            "rush": 18.6,
+            "pass": 40.74,
+            "total": 3.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "GB",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "GB",
@@ -5550,25 +5826,25 @@
     },
     {
       "abbr": "NYG",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 571.6,
-        "rush": 165.0,
-        "pass": 322.6,
-        "yardsPerGame": 345.6,
-        "pointsPerGame": 22.6,
-        "rushYardsPerGame": 109.0,
-        "rushTdsPerGame": 0.9,
-        "passYardsPerGame": 236.6,
+        "total": 587.3,
+        "rush": 173.3,
+        "pass": 323.1,
+        "yardsPerGame": 350.9,
+        "pointsPerGame": 23.6,
+        "rushYardsPerGame": 111.5,
+        "rushTdsPerGame": 1.0,
+        "passYardsPerGame": 239.5,
         "passTdsPerGame": 1.4
       },
       "defense": {
-        "total": 6.2,
-        "rush": 15.7,
-        "pass": 65.9,
-        "sacksPerGame": 2.0,
+        "total": 6.3,
+        "rush": 17.6,
+        "pass": 63.5,
+        "sacksPerGame": 1.8,
         "takeawaysPerGame": 1.4,
-        "pointsAllowedPerGame": 21.4
+        "pointsAllowedPerGame": 22.2
       },
       "gameLog": [
         {
@@ -5740,19 +6016,31 @@
             "pass": 73.14,
             "total": 8.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "IND",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "IND",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 34,
+          "pointsAgainst": 30,
+          "offense": {
+            "total": 744.0,
+            "rush": 256.0,
+            "pass": 328.0
+          },
+          "defense": {
+            "rush": 36.8,
+            "pass": 39.72,
+            "total": 7.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "SF",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "SF",
@@ -5787,25 +6075,25 @@
     },
     {
       "abbr": "NYJ",
-      "games": 11,
+      "games": 12,
       "offense": {
-        "total": 542.7,
-        "rush": 138.3,
-        "pass": 316.3,
-        "yardsPerGame": 341.8,
-        "pointsPerGame": 20.1,
-        "rushYardsPerGame": 111.0,
+        "total": 543.2,
+        "rush": 138.0,
+        "pass": 315.2,
+        "yardsPerGame": 339.8,
+        "pointsPerGame": 20.3,
+        "rushYardsPerGame": 108.0,
         "rushTdsPerGame": 0.5,
-        "passYardsPerGame": 230.8,
-        "passTdsPerGame": 1.4
+        "passYardsPerGame": 231.8,
+        "passTdsPerGame": 1.3
       },
       "defense": {
-        "total": 4.6,
-        "rush": 20.5,
+        "total": 5.3,
+        "rush": 19.4,
         "pass": 63.0,
-        "sacksPerGame": 2.6,
-        "takeawaysPerGame": 1.1,
-        "pointsAllowedPerGame": 25.3
+        "sacksPerGame": 2.8,
+        "takeawaysPerGame": 1.2,
+        "pointsAllowedPerGame": 24.2
       },
       "gameLog": [
         {
@@ -5994,19 +6282,31 @@
             "pass": 53.34,
             "total": 6.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "MIA",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "MIA",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 23,
+          "pointsAgainst": 12,
+          "offense": {
+            "total": 548.0,
+            "rush": 135.0,
+            "pass": 303.0
+          },
+          "defense": {
+            "rush": 7.7,
+            "pass": 63.52,
+            "total": 13.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 14,
+        "opponent": "DEN",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 14,
           "opponent": "DEN",
@@ -6036,25 +6336,25 @@
     },
     {
       "abbr": "PHI",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 443.9,
-        "rush": 144.8,
-        "pass": 248.1,
-        "yardsPerGame": 276.9,
-        "pointsPerGame": 16.7,
-        "rushYardsPerGame": 88.8,
+        "total": 475.3,
+        "rush": 143.3,
+        "pass": 272.0,
+        "yardsPerGame": 288.0,
+        "pointsPerGame": 18.7,
+        "rushYardsPerGame": 86.9,
         "rushTdsPerGame": 0.9,
-        "passYardsPerGame": 188.1,
-        "passTdsPerGame": 1.0
+        "passYardsPerGame": 201.1,
+        "passTdsPerGame": 1.2
       },
       "defense": {
-        "total": 3.3,
-        "rush": 18.5,
-        "pass": 67.5,
-        "sacksPerGame": 2.1,
+        "total": 3.8,
+        "rush": 19.8,
+        "pass": 68.4,
+        "sacksPerGame": 2.2,
         "takeawaysPerGame": 0.5,
-        "pointsAllowedPerGame": 23.7
+        "pointsAllowedPerGame": 25.0
       },
       "gameLog": [
         {
@@ -6226,19 +6526,31 @@
             "rush": 7.3,
             "pass": 71.78
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "DAL",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "DAL",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 39,
+          "pointsAgainst": 38,
+          "offense": {
+            "total": 789.0,
+            "rush": 128.0,
+            "pass": 511.0
+          },
+          "defense": {
+            "rush": 33.1,
+            "pass": 77.74,
+            "total": 9.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "ARI",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "ARI",
@@ -6273,25 +6585,25 @@
     },
     {
       "abbr": "PIT",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 550.1,
-        "rush": 137.8,
-        "pass": 322.3,
-        "yardsPerGame": 336.1,
-        "pointsPerGame": 21.4,
-        "rushYardsPerGame": 111.8,
+        "total": 548.2,
+        "rush": 135.9,
+        "pass": 311.4,
+        "yardsPerGame": 329.1,
+        "pointsPerGame": 21.9,
+        "rushYardsPerGame": 112.3,
         "rushTdsPerGame": 0.4,
-        "passYardsPerGame": 224.3,
-        "passTdsPerGame": 1.6
+        "passYardsPerGame": 216.8,
+        "passTdsPerGame": 1.5
       },
       "defense": {
-        "total": 7.8,
-        "rush": 11.8,
-        "pass": 66.5,
-        "sacksPerGame": 3.0,
-        "takeawaysPerGame": 1.4,
-        "pointsAllowedPerGame": 20.1
+        "total": 9.5,
+        "rush": 11.4,
+        "pass": 64.1,
+        "sacksPerGame": 2.9,
+        "takeawaysPerGame": 1.5,
+        "pointsAllowedPerGame": 18.7
       },
       "gameLog": [
         {
@@ -6463,19 +6775,31 @@
             "pass": 30.74,
             "total": 6.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "DEN",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "DEN",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 27,
+          "pointsAgainst": 5,
+          "offense": {
+            "total": 529.0,
+            "rush": 117.0,
+            "pass": 202.0
+          },
+          "defense": {
+            "rush": 7.3,
+            "pass": 39.66,
+            "total": 27.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "HOU",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "HOU",
@@ -6510,25 +6834,25 @@
     },
     {
       "abbr": "SEA",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 570.6,
-        "rush": 162.7,
-        "pass": 338.9,
-        "yardsPerGame": 347.6,
-        "pointsPerGame": 22.3,
-        "rushYardsPerGame": 114.7,
-        "rushTdsPerGame": 0.8,
-        "passYardsPerGame": 232.9,
+        "total": 563.5,
+        "rush": 158.0,
+        "pass": 338.2,
+        "yardsPerGame": 345.3,
+        "pointsPerGame": 21.8,
+        "rushYardsPerGame": 114.4,
+        "rushTdsPerGame": 0.7,
+        "passYardsPerGame": 230.9,
         "passTdsPerGame": 1.7
       },
       "defense": {
-        "total": 7.7,
-        "rush": 13.3,
-        "pass": 50.2,
-        "sacksPerGame": 2.7,
+        "total": 7.4,
+        "rush": 13.0,
+        "pass": 51.7,
+        "sacksPerGame": 2.5,
         "takeawaysPerGame": 1.3,
-        "pointsAllowedPerGame": 17.5
+        "pointsAllowedPerGame": 17.7
       },
       "gameLog": [
         {
@@ -6700,19 +7024,31 @@
             "pass": 37.02,
             "total": 10.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "SF",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "SF",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 17,
+          "pointsAgainst": 20,
+          "offense": {
+            "total": 492.0,
+            "rush": 111.0,
+            "pass": 331.0
+          },
+          "defense": {
+            "total": 4.0,
+            "rush": 10.1,
+            "pass": 67.5
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "DAL",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "DAL",
@@ -6747,25 +7083,25 @@
     },
     {
       "abbr": "SF",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 717.5,
-        "rush": 234.6,
-        "pass": 404.9,
-        "yardsPerGame": 401.5,
-        "pointsPerGame": 31.6,
-        "rushYardsPerGame": 138.6,
-        "rushTdsPerGame": 1.6,
-        "passYardsPerGame": 262.9,
+        "total": 700.1,
+        "rush": 222.5,
+        "pass": 399.5,
+        "yardsPerGame": 394.6,
+        "pointsPerGame": 30.5,
+        "rushYardsPerGame": 135.2,
+        "rushTdsPerGame": 1.5,
+        "passYardsPerGame": 259.5,
         "passTdsPerGame": 2.3
       },
       "defense": {
-        "total": 7.5,
+        "total": 8.1,
         "rush": 11.1,
-        "pass": 71.8,
-        "sacksPerGame": 1.7,
+        "pass": 71.1,
+        "sacksPerGame": 2.4,
         "takeawaysPerGame": 1.6,
-        "pointsAllowedPerGame": 20.6
+        "pointsAllowedPerGame": 20.3
       },
       "gameLog": [
         {
@@ -6937,19 +7273,31 @@
             "pass": 61.96,
             "total": 15.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "SEA",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "SEA",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 20,
+          "pointsAgainst": 17,
+          "offense": {
+            "total": 526.0,
+            "rush": 101.0,
+            "pass": 345.0
+          },
+          "defense": {
+            "rush": 11.1,
+            "pass": 64.54,
+            "total": 14.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "NYG",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "NYG",
@@ -6984,25 +7332,25 @@
     },
     {
       "abbr": "TB",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 543.5,
-        "rush": 233.5,
-        "pass": 209.0,
-        "yardsPerGame": 320.5,
-        "pointsPerGame": 22.3,
-        "rushYardsPerGame": 159.5,
-        "rushTdsPerGame": 1.2,
-        "passYardsPerGame": 161.0,
+        "total": 556.5,
+        "rush": 238.1,
+        "pass": 224.8,
+        "yardsPerGame": 335.6,
+        "pointsPerGame": 22.1,
+        "rushYardsPerGame": 159.9,
+        "rushTdsPerGame": 1.3,
+        "passYardsPerGame": 175.7,
         "passTdsPerGame": 0.8
       },
       "defense": {
-        "total": 8.8,
-        "rush": 11.0,
-        "pass": 63.9,
+        "total": 8.0,
+        "rush": 13.4,
+        "pass": 65.7,
         "sacksPerGame": 1.8,
-        "takeawaysPerGame": 2.1,
-        "pointsAllowedPerGame": 20.9
+        "takeawaysPerGame": 2.0,
+        "pointsAllowedPerGame": 22.5
       },
       "gameLog": [
         {
@@ -7174,19 +7522,31 @@
             "pass": 79.06,
             "total": 0.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "CAR",
-        "home": true
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "CAR",
-          "home": true
-        },
+          "home": true,
+          "pointsFor": 20,
+          "pointsAgainst": 38,
+          "offense": {
+            "total": 687.0,
+            "rush": 284.0,
+            "pass": 383.0
+          },
+          "defense": {
+            "rush": 37.5,
+            "pass": 84.56,
+            "total": 0.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "LAC",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "LAC",
@@ -7221,25 +7581,25 @@
     },
     {
       "abbr": "TEN",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 495.9,
-        "rush": 158.7,
-        "pass": 260.2,
-        "yardsPerGame": 298.9,
+        "total": 503.2,
+        "rush": 160.9,
+        "pass": 265.0,
+        "yardsPerGame": 305.9,
         "pointsPerGame": 19.7,
-        "rushYardsPerGame": 102.7,
+        "rushYardsPerGame": 104.5,
         "rushTdsPerGame": 0.9,
-        "passYardsPerGame": 196.2,
+        "passYardsPerGame": 201.4,
         "passTdsPerGame": 1.0
       },
       "defense": {
-        "total": 4.6,
-        "rush": 20.7,
-        "pass": 80.6,
-        "sacksPerGame": 2.1,
-        "takeawaysPerGame": 1.2,
-        "pointsAllowedPerGame": 29.0
+        "total": 3.9,
+        "rush": 21.8,
+        "pass": 78.9,
+        "sacksPerGame": 2.0,
+        "takeawaysPerGame": 1.1,
+        "pointsAllowedPerGame": 29.7
       },
       "gameLog": [
         {
@@ -7411,19 +7771,31 @@
             "pass": 113.5,
             "total": -4.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "JAX",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "JAX",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 20,
+          "pointsAgainst": 37,
+          "offense": {
+            "total": 576.0,
+            "rush": 183.0,
+            "pass": 313.0
+          },
+          "defense": {
+            "rush": 33.2,
+            "pass": 61.12,
+            "total": -3.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "WAS",
+        "home": true
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "WAS",
@@ -7458,25 +7830,25 @@
     },
     {
       "abbr": "WAS",
-      "games": 10,
+      "games": 11,
       "offense": {
-        "total": 569.5,
-        "rush": 158.1,
-        "pass": 323.4,
-        "yardsPerGame": 351.5,
-        "pointsPerGame": 21.8,
-        "rushYardsPerGame": 120.1,
-        "rushTdsPerGame": 0.6,
-        "passYardsPerGame": 231.4,
-        "passTdsPerGame": 1.5
+        "total": 564.1,
+        "rush": 161.9,
+        "pass": 308.5,
+        "yardsPerGame": 341.4,
+        "pointsPerGame": 22.3,
+        "rushYardsPerGame": 116.5,
+        "rushTdsPerGame": 0.7,
+        "passYardsPerGame": 224.9,
+        "passTdsPerGame": 1.4
       },
       "defense": {
-        "total": 5.5,
-        "rush": 14.7,
-        "pass": 78.1,
-        "sacksPerGame": 2.1,
-        "takeawaysPerGame": 1.4,
-        "pointsAllowedPerGame": 24.3
+        "total": 6.8,
+        "rush": 14.5,
+        "pass": 75.5,
+        "sacksPerGame": 2.0,
+        "takeawaysPerGame": 1.8,
+        "pointsAllowedPerGame": 23.6
       },
       "gameLog": [
         {
@@ -7648,19 +8020,31 @@
             "pass": 90.0,
             "total": 4.0
           }
-        }
-      ],
-      "nextGame": {
-        "week": 12,
-        "opponent": "ARI",
-        "home": false
-      },
-      "schedule": [
+        },
         {
           "week": 12,
           "opponent": "ARI",
-          "home": false
-        },
+          "home": false,
+          "pointsFor": 27,
+          "pointsAgainst": 17,
+          "offense": {
+            "total": 510.0,
+            "rush": 200.0,
+            "pass": 160.0
+          },
+          "defense": {
+            "rush": 13.1,
+            "pass": 49.96,
+            "total": 20.0
+          }
+        }
+      ],
+      "nextGame": {
+        "week": 13,
+        "opponent": "TEN",
+        "home": false
+      },
+      "schedule": [
         {
           "week": 13,
           "opponent": "TEN",
