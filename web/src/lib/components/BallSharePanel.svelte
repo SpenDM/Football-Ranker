@@ -27,7 +27,8 @@
 	const team = $derived(teamsByAbbr.get(teamAbbr));
 	const pct = (share: number) => `${Math.round(share * 100)}%`;
 	const exactPct = (share: number) => `${(share * 100).toFixed(1)}%`;
-	const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+	const plural = (n: number, word: string, words = `${word}s`) =>
+		`${n} ${n === 1 ? word : words}`;
 
 	/** Each slice's wedge: angles clockwise from 12 o'clock, in radians. */
 	const wedges = $derived.by(() => {
@@ -57,7 +58,7 @@
 
 	function hover(s: ShareSlice): string {
 		const who = s.id === null ? `Other (${plural(s.players, 'player')})` : `${s.name} (${s.position})`;
-		return `${who}: ${plural(s.rushes, 'rush')}, ${plural(s.targets, 'target')} · ${exactPct(s.share)}`;
+		return `${who}: ${plural(s.rushes, 'rush', 'rushes')}, ${plural(s.targets, 'target')} · ${exactPct(s.share)}`;
 	}
 
 	const picked = $derived(slices.find((s) => s.highlight));
@@ -116,7 +117,7 @@
 		</svg>
 		<p class="caption">
 			{#if picked}
-				<strong>{playerName}</strong>: {plural(picked.rushes, 'rush')} + {plural(
+				<strong>{playerName}</strong>: {plural(picked.rushes, 'rush', 'rushes')} + {plural(
 					picked.targets,
 					'target'
 				)} = {exactPct(picked.share)}
