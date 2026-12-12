@@ -8,6 +8,7 @@ import {
 	type Split
 } from './team-rankings';
 import { gameInWeek, isBye } from './schedule';
+import { latestWeekOf, weightedAverage } from './recency';
 
 export type SlotId = 'QB' | 'RB' | 'WR' | 'TE' | 'FLEX' | 'DST' | 'K';
 
@@ -21,7 +22,7 @@ export type Slot = {
 };
 
 const playerFormula = (allowed: string) =>
-	`Matchup score: the player's points per game (missed games in the last ${RECENT_DNP_WEEKS} weeks count as 0) × the opponent's ${allowed} defense rank (by PPR points allowed) scaled from ×${MIN_FACTOR} (#1, toughest) to ×${MAX_FACTOR} (#32).`;
+	`Matchup score: the player's recency-weighted points per game (missed games in the last ${RECENT_DNP_WEEKS} weeks count as 0) × the opponent's ${allowed} defense rank (by PPR points allowed) scaled from ×${MIN_FACTOR} (#1, toughest) to ×${MAX_FACTOR} (#32).`;
 
 /** Games a player missed within this many latest weeks count as 0 points in matchup scores. */
 export const RECENT_DNP_WEEKS = 3;
@@ -95,7 +96,7 @@ export type PlayerEntry = {
 	/** "QB" … "K", or "D/ST". */
 	position: string;
 	games: number;
-	/** Fantasy points per game played. */
+	/** Fantasy points per game played, weighting recent weeks more (see recency.ts). */
 	average: number;
 	/** Game-by-game points (including team games the player missed), then the selected week's
 	 *  game. */
@@ -161,8 +162,9 @@ export function matchupFactor(rank: number, teamCount = 32): number {
 }
 
 /**
- * @param latestWeek The latest week with games counted; DNPs from the last RECENT_DNP_WEEKS
- *   weeks count as 0-point games in the matchup score.
+ * @param latestWeek The latest week with games counted: games are weighted by how many weeks
+ *   before it they were, and DNPs from the last RECENT_DNP_WEEKS weeks count as 0-point games
+ *   in the matchup score.
  * @param week The week to judge the matchup for (the team's next game by default).
  */
 export function playerEntry(
@@ -200,8 +202,14 @@ export function playerEntry(
 	// Byes aren't missed games, so they don't count here (or anywhere else).
 	const recentDnps = breakdown.filter(
 		(g) => g.didNotPlay && g.week > latestWeek - RECENT_DNP_WEEKS
-	).length;
-	const matchupAverage = player.total / (player.games + recentDnps);
+	);
+	const playedGames = player.gameLog.map((g) => ({ week: g.week, value: g.points }));
+	const average = weightedAverage(playedGames, latestWeek) ?? player.average;
+	const matchupAverage =
+		weightedAverage(
+			[...playedGames, ...recentDnps.map((g) => ({ week: g.week, value: 0 }))],
+			latestWeek
+		) ?? 0;
 	if (team) breakdown.push(...byeRows(team, week));
 
 	const next = team ? gameInWeek(team, week) : null;
@@ -227,7 +235,7 @@ export function playerEntry(
 		team: player.team,
 		position: player.position,
 		games: player.games,
-		average: player.average,
+		average,
 		breakdown,
 		opponentRankLabel: SPLIT_NAMES[split],
 		matchup
@@ -280,7 +288,7 @@ export function slotEntries(
 	const teams = new Map(teamStats.map((t) => [t.abbr, t]));
 	if (slot.id === 'DST') return teamStats.map((t) => dstEntry(t, teams, ranks, week));
 	const allowed = allowedRanks(teamStats);
-	const latestWeek = Math.max(0, ...teamStats.flatMap((t) => t.gameLog.map((g) => g.week)));
+	const latestWeek = latestWeekOf(teamStats);
 	return players
 		.filter((p) => slot.positions.includes(p.position))
 		.map((p) => playerEntry(p, teams, allowed, latestWeek, week));

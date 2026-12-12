@@ -119,14 +119,43 @@ describe('slotEntries', () => {
 			{ week: 3, opponent: 'DAL', home: true, score: null, opponentRank: 3 }
 		]);
 		expect(rb1.opponentRankLabel).toBe('rushing defense rank');
-		// The week 2 DNP is recent, so rb1 averages (12 + 0) / 2 for the matchup (× DAL rush #3).
-		expect(rb1.matchup?.score).toBeCloseTo(6 * (0.6 + 1.6 / 3));
+		// The week 2 DNP is recent, so it counts as 0 at the latest week's full weight: rb1 averages
+		// (0.9 × 12 + 1 × 0) / 1.9 for the matchup (× DAL rush #3).
+		expect(rb1.matchup?.score).toBeCloseTo(((0.9 * 12) / 1.9) * (0.6 + 1.6 / 3));
 		expect(rb1.average).toBe(12);
 
 		// Once week 2 is more than 3 weeks back, the DNP no longer counts.
 		const nyj = { ...teams[3], gameLog: [game(5, 'BUF', true)] };
 		const [later] = slotEntries(slot('RB'), players, [kc, ...teams.slice(1, 3), nyj], ranks);
 		expect(later.matchup?.score).toBeCloseTo(12 * (0.6 + 1.6 / 3));
+	});
+
+	it("weights a player's recent games more in their average", () => {
+		const zero = { total: 0, rush: 0, pass: 0 };
+		const kc = {
+			...teams[0],
+			gameLog: [1, 2].map((week) => ({
+				week,
+				opponent: 'NYJ',
+				home: true,
+				pointsFor: 0,
+				pointsAgainst: 0,
+				offense: zero,
+				defense: zero
+			}))
+		};
+		const hot = {
+			...player('rb1', 'RB', 'KC', 20),
+			games: 2,
+			total: 40,
+			gameLog: [
+				{ week: 1, opponent: 'NYJ', home: true, points: 30 },
+				{ week: 2, opponent: 'NYJ', home: true, points: 10 }
+			]
+		};
+		const [entry] = slotEntries(slot('RB'), [hot], [kc, ...teams.slice(1)], ranks);
+		// (0.9 × 30 + 1 × 10) / 1.9, below the plain average of 20.
+		expect(entry.average).toBeCloseTo(37 / 1.9);
 	});
 });
 

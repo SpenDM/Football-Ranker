@@ -12,6 +12,7 @@
 	import type { PlayerEntry } from '$lib/fantasy-roster/player-rankings';
 	import { resolveWeek } from '$lib/fantasy-roster/schedule';
 	import { rankIndex } from '$lib/fantasy-roster/team-rankings';
+	import { recencyWeightedTeams } from '$lib/fantasy-roster/recency';
 	import { rosterSlot, rosterWeek, unavailable } from '$lib/stores/rosterMode.svelte';
 	import AvailabilityButton from './AvailabilityButton.svelte';
 	import PlayerLookup from './PlayerLookup.svelte';
@@ -20,7 +21,9 @@
 	/** Rows shown in each column. */
 	const LIST_LENGTH = 20;
 
-	const ranks = rankIndex(fantasyTeams.teams);
+	// Ranks and averages use recency-weighted per-game scores.
+	const teams = recencyWeightedTeams(fantasyTeams.teams);
+	const ranks = rankIndex(teams);
 
 	let data = $state<FantasyPlayerData | null>(null);
 	let failed = $state(false);
@@ -32,7 +35,7 @@
 	const slot = $derived(SLOTS.find((s) => s.id === rosterSlot.current) ?? SLOTS[0]);
 	const week = $derived(resolveWeek(fantasyTeams.teams, rosterWeek.current));
 	const entries = $derived(
-		data ? slotEntries(slot, data.players, fantasyTeams.teams, ranks, week) : []
+		data ? slotEntries(slot, data.players, teams, ranks, week) : []
 	);
 	/** Ball Share for QBs, RBs, WRs and TEs, once the player data has it. */
 	function ballShare(entry: PlayerEntry) {

@@ -14,16 +14,19 @@
 		topAndBottom,
 		UNITS
 	} from '$lib/fantasy-roster/team-rankings';
+	import { RECENCY_NOTE, recencyWeightedTeams } from '$lib/fantasy-roster/recency';
 	import { rosterMode } from '$lib/stores/rosterMode.svelte';
 
 	const { season, throughWeek, weekComplete } = fantasyTeams;
 
-	// The data is fixed at build time, so the rankings only need computing once.
-	const ranks = rankIndex(fantasyTeams.teams);
+	// The data is fixed at build time, so the rankings only need computing once. Every ranking
+	// uses recency-weighted per-game scores.
+	const teams = recencyWeightedTeams(fantasyTeams.teams);
+	const ranks = rankIndex(teams);
 	const views = UNITS.map((view) => ({
 		...view,
 		categories: view.categories.map((category) => {
-			const ranked = rankTeams(fantasyTeams.teams, view.unit, category);
+			const ranked = rankTeams(teams, view.unit, category);
 			return {
 				...category,
 				ranked,
@@ -104,6 +107,7 @@
 	{#if throughWeek && !weekComplete}Some Week {throughWeek} games aren't in yet.{/if}
 	Updated every Tuesday during the season from
 	<a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a>.
+	{RECENCY_NOTE}
 </footer>
 
 <style>

@@ -1,4 +1,5 @@
 import type { TeamFantasyStats } from '$lib/data/fantasy';
+import { weightedAverage } from './recency';
 
 export const REGULAR_SEASON_WEEKS = 18;
 
@@ -51,8 +52,9 @@ export type PowerWeek = {
 };
 
 /**
- * Overall offense or defense rank of each team from its games before `week` (per-game average,
- * higher is better, ties alphabetical). Teams with no games yet are left out.
+ * Overall offense or defense rank of each team from its games before `week` (per-game average
+ * weighting recent weeks more, with the week before `week` as the latest; higher is better, ties
+ * alphabetical). Teams with no games yet are left out.
  */
 export function unitRanksBefore(
 	teams: TeamFantasyStats[],
@@ -60,10 +62,11 @@ export function unitRanksBefore(
 	week: number
 ): Map<string, number> {
 	const averages = teams.flatMap((t) => {
-		const played = t.gameLog.filter((g) => g.week < week);
-		if (!played.length) return [];
-		const avg = played.reduce((sum, g) => sum + g[unit].total, 0) / played.length;
-		return [{ abbr: t.abbr, avg }];
+		const played = t.gameLog
+			.filter((g) => g.week < week)
+			.map((g) => ({ week: g.week, value: g[unit].total }));
+		const avg = weightedAverage(played, week - 1);
+		return avg === null ? [] : [{ abbr: t.abbr, avg }];
 	});
 	averages.sort((a, b) => b.avg - a.avg || a.abbr.localeCompare(b.abbr));
 	return new Map(averages.map((a, i) => [a.abbr, i + 1]));
