@@ -7,15 +7,16 @@
 		type MatchupSide
 	} from '$lib/fantasy-roster/team-matchups';
 	import { rankIndex } from '$lib/fantasy-roster/team-rankings';
+	import { recencyWeightedTeams } from '$lib/fantasy-roster/recency';
 	import { rosterWeek } from '$lib/stores/rosterMode.svelte';
 	import GameResultsPanel from './GameResultsPanel.svelte';
 
 	// The data is fixed at build time, so the ranks only need computing once.
-	const ranks = rankIndex(fantasyTeams.teams);
-	const { week, games, byes } = $derived(
-		upcomingMatchups(fantasyTeams.teams, ranks, rosterWeek.current)
-	);
-	const statsByAbbr = new Map(fantasyTeams.teams.map((t) => [t.abbr, t]));
+	// Ranks use recency-weighted per-game scores.
+	const teams = recencyWeightedTeams(fantasyTeams.teams);
+	const ranks = rankIndex(teams);
+	const { week, games, byes } = $derived(upcomingMatchups(teams, ranks, rosterWeek.current));
+	const statsByAbbr = new Map(teams.map((t) => [t.abbr, t]));
 
 	/** The team whose results are open. */
 	let open = $state<string | null>(null);
